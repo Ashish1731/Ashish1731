@@ -109,7 +109,7 @@ A comprehensive WordPress plugin that identifies unused plugins, checks update s
 
 - 📧 **Email:** [ashishmacrotech@gmail.com](mailto:ashishmacrotech@gmail.com)
 - 🐙 **GitHub:** [github.com/Ashish1731](https://github.com/Ashish1731)
-- 🌐 **Website:** [ashishmacrotech.com](https://effortless-buttercream-4136aa.netlify.app/)
+- 🌐 **Website:** [ashishdesigns.online](https://ashishdesigns.online)
 - 📱 **Phone:** +91-7837523671
 
 ---
